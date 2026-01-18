@@ -1,0 +1,71 @@
+body {
+  background-color: #a88c8c;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 200px;
+  margin-left: 200px;
+  margin-right: 200px;
+  padding: 20px;
+  font-family: 'Times New Roman', Times, serif;
+  border-style: dotted;
+}
+
+input[type = "text"] {
+  width: 90%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: none;
+  background-color: #250808;
+  color: #fff;
+  text-align: center;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #bbb;
+}
+
+form button {
+  font-size: 16px;
+  border-radius: 12px;
+  background-color: rgb(90, 25, 25);
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 40px;
+  transition: background-color 0.3s;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #240707;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.4rem;
+}
+
+.card p {
+  margin-bottom: 10px;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.card span {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #448ee3;
+}
